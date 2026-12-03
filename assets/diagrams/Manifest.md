@@ -1,5 +1,5 @@
 # Architecture Assets Manifest
-_Last update_: 2026-12-01T19:11:59.843210Z
+_Last update_: 2026-12-03T00:24:49.082231Z
 
 ## Diagrams
 
